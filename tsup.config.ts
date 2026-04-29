@@ -9,4 +9,7 @@ export default defineConfig({
   target: "node18",
   treeshake: true,
   splitting: false,
+  outExtension({ format }) {
+    return { js: format === "esm" ? ".mjs" : ".cjs" }
+  },
 })
