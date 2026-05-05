@@ -38,3 +38,39 @@ export type {
   PhoneNumber,
   PriceComponent,
 } from "./endpoints/calculate.js"
+
+export type {
+  ShipmentAddress,
+  ShipmentAdditionalServices,
+  ShipmentCOD,
+  ShipmentContent,
+  ShipmentDeclaredValue,
+  ShipmentOBPD,
+  ShipmentParcelInput,
+  ShipmentParcelSize,
+  ShipmentPayment,
+  ShipmentPhoneNumber,
+  ShipmentRecipient,
+  ShipmentRole,
+  ShipmentSender,
+  ShipmentService,
+  ShipmentPrice,
+  CreateShipmentRequest,
+  CreateShipmentResponse,
+  CreatedShipmentParcel,
+} from "./endpoints/shipment.js"
+
+export type {
+  ParcelToPrint,
+  PrintAdditionalWaybillSenderCopy,
+  PrintPaperSize,
+  PrintParcelRef,
+  PrintRequest,
+  PrintResponse,
+} from "./endpoints/print.js"
+
+export type {
+  TrackingEvent,
+  TrackingResult,
+  TrackingStatus,
+} from "./endpoints/track.js"

@@ -6,6 +6,9 @@ import {
   type CalculationRequest,
   type CalculationResponse,
 } from "./endpoints/calculate.js"
+import { ShipmentEndpoint } from "./endpoints/shipment.js"
+import { PrintEndpoint } from "./endpoints/print.js"
+import { TrackEndpoint } from "./endpoints/track.js"
 import type { Language, SpeedyClientOptions } from "./types.js"
 
 const DEFAULT_BASE_URL = "https://api.speedy.bg/v1"
@@ -28,6 +31,9 @@ export class SpeedyClient {
   readonly baseUrl: string
   readonly contract: ContractEndpoint
   readonly location: LocationEndpoint
+  readonly shipment: ShipmentEndpoint
+  readonly print: PrintEndpoint
+  readonly track: TrackEndpoint
 
   private readonly username: string
   private readonly password: string
@@ -59,6 +65,9 @@ export class SpeedyClient {
 
     this.contract = new ContractEndpoint(this)
     this.location = new LocationEndpoint(this)
+    this.shipment = new ShipmentEndpoint(this)
+    this.print = new PrintEndpoint(this)
+    this.track = new TrackEndpoint(this)
   }
 
   /**

@@ -1,6 +1,6 @@
 {
   "name": "@pzd060/speedy-sdk",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "TypeScript SDK for the Speedy Bulgaria courier API (api.speedy.bg). Zero runtime dependencies, dual ESM/CJS, fully typed.",
   "license": "MIT",
   "author": "pzd060",
