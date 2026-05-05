@@ -7,7 +7,7 @@ A small, typed TypeScript SDK for [Speedy](https://www.speedy.bg/) — the large
 - Maps cleanly to Speedy's URL paths: `client.contract`, `client.location`, `client.calculate(...)`
 - Throws `SpeedyApiError` with Speedy's full error envelope (`context`, `id`, `code`)
 
-> **Status:** v0.1.0 covers contract, location, and calculate endpoints — enough to validate addresses and quote a shipment. Shipment creation, label printing, cancellation, and tracking land in 0.2.x.
+> **Status:** v0.2.0 adds shipment creation, cancellation, PDF label printing, and parcel tracking on top of the v0.1.0 contract/location/calculate base.
 
 ## Install
 
@@ -89,9 +89,9 @@ SPEEDY_USERNAME=... SPEEDY_PASSWORD=... pnpm test
 | Version | Endpoints |
 |---|---|
 | 0.1.x ✅ | `/client/contract/`, `/location/site/`, `/location/street/`, `/location/office/`, `/calculate/` |
-| 0.2.x | `/shipment/`, `/shipment/{id}/cancel/`, `/print/` (PDF labels) |
-| 0.3.x | `/track/`, `/services/`, `/services/destination/` |
-| 0.4.x | International services, returns, COD payouts |
+| 0.2.x ✅ | `/shipment/` (create), `/shipment/cancel/`, `/print/` (PDF labels), `/track/` |
+| 0.3.x | `/services/`, `/services/destination/`, returns, COD payouts |
+| 0.4.x | International services, bulk tracking, payout management |
 
 ## Contributing
 

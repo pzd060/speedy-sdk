@@ -1,6 +1,6 @@
 {
   "name": "@pzd060/speedy-sdk",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "TypeScript SDK for the Speedy Bulgaria courier API (api.speedy.bg). Zero runtime dependencies, dual ESM/CJS, fully typed.",
   "license": "MIT",
   "author": "pzd060",
@@ -21,18 +21,22 @@
     "ecommerce",
     "logistics"
   ],
-  "type": "module",
   "engines": {
     "node": ">=18"
   },
   "main": "./dist/index.cjs",
-  "module": "./dist/index.js",
+  "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.cjs"
+      }
     }
   },
   "files": [
@@ -46,6 +50,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
+    "prepare": "pnpm run build",
     "prepublishOnly": "pnpm run typecheck && pnpm run build"
   },
   "devDependencies": {
